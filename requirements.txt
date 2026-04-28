@@ -1,0 +1,15 @@
+# Dependencias del proyecto
+
+pandas>=2.0.0
+openpyxl>=3.1.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+pdf2image>=1.16.0
+pypdf>=3.16.0
+python-dotenv>=1.0.0
+streamlit>=1.34.0
+
+# Herramientas opcionales de desarrollo
+pytest>=7.4.0
+black>=23.9.0
+flake8>=6.0.0
